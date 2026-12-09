@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Laboratorium Maya Biodiesel</title>
+<meta name="claude:search" content="Laboratorium maya interaktif tentang pembuatan biodiesel dengan transesterifikasi dua tahap untuk siswa SMP/MTs Fase D. Berisi materi, riset, pengenalan alat, simulasi animasi, prosedur konseptual, LKPD, kuis dan sertifikat. Tampilan hijau sage dengan mode gelap.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef3ec;--card:#fff;--tx:#1d2b22;--mu:#5b6b60;--sage:#7a9e7e;--sd:#4f7a55;--gold:#d9a521;--blue:#2f6fa8;--red:#c0392b;--bd:#d5e0d3}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111a14;--card:#1b2a20;--tx:#e8f1ea;--mu:#9bb0a0;--sage:#8fb893;--sd:#a5d3a9;--gold:#f0bf3f;--blue:#6aaee6;--bd:#2e4234}}
+:root[data-theme=dark]{--bg:#111a14;--card:#1b2a20;--tx:#e8f1ea;--mu:#9bb0a0;--sage:#8fb893;--sd:#a5d3a9;--gold:#f0bf3f;--blue:#6aaee6;--bd:#2e4234}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,'Segoe UI',sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--bd);display:flex;align-items:center;gap:8px;padding:8px 14px;flex-wrap:wrap}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--card)}
+.logo{font-weight:800;color:var(--sd);cursor:pointer}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1}
+nav a{white-space:nowrap;padding:6px 11px;border-radius:99px;color:var(--mu);text-decoration:none;font-size:14px;cursor:pointer}
+nav a.on,nav a:hover{background:var(--sage);color:#fff}
+button,.btn{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:9px 16px;background:var(--sd);color:#fff;font-weight:600;transition:.2s;text-decoration:none;display:inline-block}
+button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 6px 14px #0003}
+button.g{background:var(--gold);color:#222}button.b{background:var(--blue)}button.o{background:transparent;color:var(--sd);border:2px solid var(--sd)}
+main{max-width:1050px;margin:auto;padding:18px 14px 60px}
+section{display:none;animation:in .4s}section.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+h1,h2,h3{line-height:1.25}h2{color:var(--sd)}
+.hero{background:linear-gradient(135deg,var(--sage),var(--blue));color:#fff;border-radius:22px;padding:30px 22px;box-shadow:0 14px 30px #0003}
+.hero h1{margin:.2em 0}.hero .btn,.hero button{margin:4px 6px 4px 0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:16px 0}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:16px;transition:.25s;box-shadow:0 3px 10px #0001}
+.card:hover{transform:perspective(600px) rotateX(3deg) translateY(-4px);box-shadow:0 14px 24px #0003}
+.card .ic{font-size:34px}
+.warn{background:#fff3cd;color:#5a4300;border-left:6px solid var(--gold);padding:10px 14px;border-radius:10px;margin:12px 0}
+.note{background:#e3f0fb;color:#12395c;border-left:6px solid var(--blue);padding:10px 14px;border-radius:10px;margin:12px 0}
+.bar{height:12px;background:var(--bd);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--sage));transition:.5s}
+.tool{text-align:center;cursor:pointer;background:radial-gradient(circle at 30% 20%,var(--card),var(--bd))}
+.tool .ic{font-size:44px;filter:drop-shadow(0 8px 4px #0004)}
+#modal{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+#modal.on{display:flex}#modal .card{max-width:440px;width:100%}
+input,textarea,select{width:100%;font:inherit;padding:9px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+textarea{min-height:70px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid var(--bd);padding:6px}
+.scroll{overflow-x:auto}
+.flow{display:flex;flex-direction:column;gap:6px;align-items:center}
+.step{width:min(520px,100%);padding:10px 14px;border-radius:14px;color:#fff;text-align:center;font-weight:600}
+.s1{background:var(--sd)}.s2{background:var(--blue)}.s0{background:var(--gold);color:#222}
+.arrow{color:var(--mu)}
+.q{margin:12px 0;padding:12px;border:1px solid var(--bd);border-radius:14px;background:var(--card)}
+.q label{display:block;padding:3px 0;cursor:pointer}
+.ok{color:#1e8449;font-weight:600}.no{color:var(--red);font-weight:600}
+svg text{fill:var(--tx);font-size:12px}
+.cert{border:8px double var(--gold);padding:24px;text-align:center;background:var(--card);border-radius:12px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.bub{animation:rise 1.5s infinite}.fast .bub{animation-duration:.6s}@keyframes rise{from{transform:translateY(0);opacity:.9}to{transform:translateY(-34px);opacity:0}}
+@keyframes shake{0%,100%{transform:translateX(-2px)}50%{transform:translateX(2px)}}@keyframes flash{50%{box-shadow:0 0 0 6px #e02a}}@keyframes stir{0%,100%{transform:scaleX(1)}50%{transform:scaleX(-1)}}@keyframes flow{to{stroke-dashoffset:-16}}
+#fl2{transform-box:fill-box;transform-origin:center}.stir{transform-box:fill-box;transform-origin:center}.stir.on{animation:stir .6s infinite}.hw path{animation:rise 1.8s infinite}.lq{transition:fill 1.2s}#cd{animation:flow .8s linear infinite}.hotb{animation:flash .7s infinite}.hotm{background:#fde3e0;color:#7a1710;border-left-color:var(--red)}
+ .quick-search{width:145px;max-width:32vw;padding:6px 10px;font-size:13px}
+header{gap:7px}
+nav a{transition:.2s}
+body.focus-mode header nav,body.focus-mode .quick-search{display:none}
+.extra-panel{background:linear-gradient(135deg,var(--card),var(--bg));border:1px solid var(--bd);border-radius:18px;padding:16px;margin:14px 0}
+.challenge-question{font-size:1.08rem;font-weight:750;margin:8px 0}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.badge-chip{border:1px solid var(--bd);background:var(--bg);border-radius:999px;padding:6px 10px;font-size:13px}
+.badge-chip.locked{opacity:.42;filter:grayscale(1)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:80;background:var(--tx);color:var(--card);padding:11px 16px;border-radius:999px;box-shadow:0 8px 28px #0004;transition:.25s;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.pulse{animation:pulse .5s ease}
+@keyframes pulse{50%{transform:scale(1.04)}}
+@media(max-width:720px){.quick-search{order:3;width:100%;max-width:none}nav{order:2;flex-basis:100%}}
+@media print{header,nav,.noprint,#modal,.toast{display:none!important}section{display:none!important}section.on{display:block!important}body::before{display:none}}
+</style>
+</head>
+<body>
+<header><span class="logo" onclick="go('beranda')">🧪 LabMaya Biodiesel</span><nav id="nav"></nav>
+<input id="quickSearch" class="quick-search" type="search" placeholder="⌕ Cari menu..." aria-label="Cari menu" oninput="filterNav(this.value)">
+<button class="o" onclick="toggleFocus()" aria-label="Mode fokus" title="Mode fokus">🎯</button>
+<button class="o" onclick="theme()" aria-label="Ganti tema" title="Ganti tema">🌓</button></header>
+<main>
+
+<section id="beranda">
+<div class="hero"><div>🧪 ⚗️ 🔬 ♻️</div><h1>Laboratorium Maya: Biodiesel Transesterifikasi Dua Tahap</h1>
+<p>Jelajahi bagaimana minyak, termasuk minyak jelantah, bisa diolah menjadi bahan bakar terbarukan lewat simulasi digital yang aman. Untuk siswa SMP/MTs Fase D.</p>
+<button class="g" onclick="go('materi')">📖 Mulai Belajar</button><button onclick="go('simulasi')">⚗️ Masuk Laboratorium</button><button class="b" onclick="go('riset')">🔍 Riset</button></div>
+<div class="card" style="margin-top:16px"><b>Progres belajar</b> <span id="pt"></span><div class="bar"><i id="pb" style="width:0"></i></div></div>
+ <div class="extra-panel">
+  <div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap"><b>⚡ Misi kilat laboratorium</b><span class="badge-chip">+10 XP tiap bagian selesai</span></div>
+  <p id="challengeHint">Pemanasan otak sebelum masuk laboratorium!</p>
+  <div class="challenge-question" id="challengeQuestion">Apa hasil samping utama transesterifikasi?</div>
+  <div id="challengeAnswer" class="note" hidden>Gliserol. Dalam model dua tahap, gliserol dipisahkan di antara tahap agar reaksi berikutnya dapat berlangsung lebih sempurna.</div>
+  <button class="g" onclick="revealChallenge()">💡 Lihat jawaban</button>
+  <button class="o" onclick="newChallenge()">🔄 Tantangan lain</button>
+ </div>
+ <div class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><b>🏅 Koleksi lencana</b><span id="xpCount">0 XP</span></div>
+  <div id="badgeList" class="badges"></div>
+  <p class="note" style="margin-bottom:0">Selesaikan bagian belajar untuk membuka lencana. Progres tersimpan di perangkat ini.</p>
+ </div>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0" class="noprint">
+  <button class="o" onclick="toggleFocus()">🎯 Mode fokus</button>
+  <button class="o" onclick="resetProgress()">↺ Reset progres</button>
+ </div>
+<div class="grid">
+<div class="card"><div class="ic">📖</div><h3>Materi</h3><p>Konsep dasar biodiesel.</p><button onclick="go('materi')">Buka Materi</button></div>
+<div class="card"><div class="ic">🛠️</div><h3>Alat</h3><p>Kenali alat dan keselamatannya.</p><button onclick="go('alat')">Jelajahi Alat</button></div>
+<div class="card"><div class="ic">⚗️</div><h3>Simulasi</h3><p>Animasi dua tahap.</p><button onclick="go('simulasi')">Simulasi Laboratorium</button></div>
+<div class="card"><div class="ic">📝</div><h3>LKPD</h3><p>Lembar kerja interaktif.</p><button onclick="go('lkpd')">Kerjakan LKPD</button></div>
+<div class="card"><div class="ic">🏆</div><h3>Evaluasi</h3><p>25 soal dan sertifikat.</p><button onclick="go('evaluasi')">Evaluasi</button></div>
+</div>
+<div class="card"><h3>🎯 Tujuan pembelajaran</h3><ul>
+<li>Menjelaskan pengertian biodiesel dan bahan bakunya.</li>
+<li>Membedakan esterifikasi dan transesterifikasi.</li>
+<li>Membandingkan proses satu tahap dan dua tahap.</li>
+<li>Mengamati simulasi, menganalisis data, dan menyimpulkan.</li>
+<li>Menghubungkan minyak jelantah dengan energi terbarukan dan lingkungan.</li></ul></div>
+<div class="warn">⚠️ <b>Keselamatan:</b> semua proses di sini adalah model digital. Metanol beracun dan mudah terbakar, KOH korosif. Jangan mencoba bahan ini sendiri.</div>
+<div class="note">🧑‍🏫 <b>Catatan verifikasi guru:</b> dokumen "Reaksi transesterifikasi.pdf" dan "pembuatan biodiesel skala laboratorium.pptx" belum terbaca saat situs ini dibuat. Isi di sini memakai konsep umum dan pembagian 80%/20% dari permintaan Anda. Cocokkan istilah dan angka dengan kedua dokumen sebelum dipakai di kelas.</div>
+</section>
+
+<section id="materi"><h2>📖 Materi</h2><div class="tabs" id="mt"></div><div class="card" id="mc"></div>
+<button class="g" onclick="done('materi');go('mengapa')">Lanjut: Mengapa Dua Tahap? →</button> <button class="o" onclick="go('beranda')">Kembali ke Beranda</button></section>
+
+<section id="mengapa"><h2>🔁 Mengapa Dua Tahap?</h2>
+<div class="two">
+<div class="card"><h3>Satu tahap</h3><p>Semua metanol dan katalis dicampur sekaligus. Gliserol terbentuk dan menumpuk bersama hasil reaksi.</p><svg viewBox="0 0 200 110" width="100%"><rect x="30" y="20" width="140" height="80" rx="10" fill="none" stroke="currentColor"/><rect id="o1" x="32" y="60" width="136" height="38" fill="#d9a521"/><text x="60" y="15">Reaksi 100% sekaligus</text></svg></div>
+<div class="card"><h3>Dua tahap</h3><p>Reaksi dibagi dua. Gliserol dipisahkan di antara tahap, sehingga reaksi bisa berjalan lebih sempurna.</p><svg viewBox="0 0 200 110" width="100%"><rect x="30" y="20" width="140" height="80" rx="10" fill="none" stroke="currentColor"/><rect id="o2" x="32" y="60" width="136" height="24" fill="#d9a521"/><rect id="g2" x="32" y="84" width="136" height="14" fill="#8a5a2b"/><text x="40" y="15">Tahap 1 → pisah → Tahap 2</text></svg></div></div>
+<button onclick="anim()">▶ Putar animasi perbandingan</button>
+<div class="card" style="margin-top:14px"><h3>Pembagian konsep</h3>
+<p>Tahap 1: <b>80%</b></p><div class="bar"><i style="width:80%"></i></div><p>Tahap 2: <b>20%</b></p><div class="bar"><i style="width:20%;background:var(--blue)"></i></div>
+<p>Sesuai permintaan, bahan yang diperlukan dibagi 80% pada tahap pertama dan 20% pada tahap kedua.</p></div>
+<div class="card"><h3>Alasan teknis</h3><ul><li>Gliserol yang dibuang membuat reaksi bergeser ke arah biodiesel (FAME).</li><li>Hasil tahap pertama disempurnakan di tahap kedua.</li><li>Biodiesel lebih mudah dimurnikan.</li></ul></div>
+<div class="note">🧑‍🏫 <b>Verifikasi:</b> pastikan dokumen menyebut apa yang dibagi 80%/20% (metanol, katalis, atau keduanya). Jika ada perbedaan antara PDF dan PPTX, catat dan jangan disatukan diam-diam.</div>
+<button class="g" onclick="done('mengapa');go('riset')">Lanjut ke Riset →</button> <button class="o" onclick="go('beranda')">Beranda</button></section>
+
+<section id="riset"><h2>🔍 Pusat Riset</h2>
+<div class="grid" id="rg"></div>
+<div class="card"><h3>Cari referensi</h3><input id="rs" placeholder="Ketik kata kunci, mis. gliserol" oninput="refs()"><ul id="rl"></ul></div>
+<div class="card"><h3>Catatan hasil riset</h3><textarea id="rn" placeholder="Tulis temuanmu..." oninput="save('rn')"></textarea><button onclick="addNote()">Simpan catatan</button><ul id="nl"></ul></div>
+<button class="o" onclick="done('riset');go('beranda')">Kembali ke Beranda</button></section>
+
+<section id="alat"><h2>🛠️ Pengenalan Alat</h2><p>Klik alat untuk melihat fungsi dan keselamatannya.</p><div class="grid" id="ag"></div>
+<button class="g" onclick="done('alat');go('simulasi')">Lanjut: Simulasi →</button></section>
+
+<section id="simulasi"><h2>⚗️ Simulasi Laboratorium</h2>
+<div class="warn">Model edukasi digital, bukan instruksi eksperimen nyata.</div>
+<div class="two"><div class="card"><svg viewBox="0 0 240 240" width="100%"><path d="M60 30v150q0 40 60 40t60-40V30" fill="none" stroke="currentColor" stroke-width="3"/><rect id="sl3" x="63" y="150" width="114" height="0" fill="#8a5a2b"/><rect id="sl2" x="63" y="100" width="114" height="0" fill="#d9a521"/><text id="sl4" x="95" y="20">🔥</text></svg></div>
+<div class="card"><h3 id="st">Siap dimulai</h3><p id="sd">Tekan Mulai.</p><div class="bar"><i id="sb" style="width:0"></i></div><p><span id="sn">0</span>/7 tahap</p>
+<button onclick="simStart()">▶ Mulai</button> <button class="g" onclick="simPause()">⏸ Jeda</button> <button class="b" onclick="simResume()">⏯ Lanjutkan</button> <button class="o" onclick="simReset()">↺ Ulangi</button> <button class="o" onclick="simExplain()">💡 Lihat Penjelasan</button>
+<p id="sx" class="note" style="display:none"></p></div></div>
+<div class="card" id="rigc" style="margin-top:14px"><h3>🔧 Rangkaian Alat Virtual dan Efeknya</h3><p>Geser suhu model untuk melihat efek pemanasan, reaksi, dan terlalu panas. Skala 0–100 adalah skala model, bukan suhu kerja nyata.</p>
+<svg viewBox="0 0 320 270" width="100%" role="img" aria-label="Rangkaian alat: pemanas, labu reaktor, pengaduk, termometer, kondensor, selang, pompa air, statif dan klem"><defs><clipPath id="fc"><circle cx="160" cy="175" r="40"/></clipPath><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f5"/><stop offset="1" stop-color="#7fb6dd"/></linearGradient></defs>
+<rect x="20" y="252" width="120" height="10" rx="3" fill="#6b7b70"/><rect x="45" y="40" width="7" height="212" fill="#8a9a8e"/><rect x="45" y="118" width="105" height="6" fill="#8a9a8e"/><rect x="142" y="114" width="36" height="14" rx="3" fill="#556"/>
+<rect x="95" y="226" width="130" height="22" rx="5" fill="#445"/><rect id="hp" x="105" y="228" width="110" height="7" rx="3" fill="#ff9a2f" style="opacity:0;transition:.4s"/>
+<g class="hw" id="hw" style="opacity:0;transition:.5s" fill="none" stroke="#ff8a2f" stroke-width="2"><path d="M120 222q5-8 10 0t10 0"/><path d="M150 222q5-8 10 0t10 0" style="animation-delay:.5s"/><path d="M178 222q5-8 10 0t10 0" style="animation-delay:1s"/></g>
+<g id="fl2"><g clip-path="url(#fc)"><rect id="lq" class="lq" x="110" y="170" width="100" height="60" style="fill:#d9a521"/><rect id="lg" x="110" y="215" width="100" height="0" fill="#8a5a2b" style="transition:.8s"/><g id="bb" style="opacity:0;transition:.5s"></g></g><circle cx="160" cy="175" r="40" fill="none" stroke="currentColor" stroke-width="3"/><rect x="150" y="105" width="20" height="35" fill="none" stroke="currentColor" stroke-width="3"/><g id="st" class="stir"><line x1="160" y1="95" x2="160" y2="200" stroke="#999" stroke-width="3"/><rect x="145" y="196" width="30" height="5" fill="#999"/></g></g>
+<rect x="148" y="40" width="24" height="68" rx="5" fill="url(#gl)" stroke="currentColor" stroke-width="2"/><line id="cd" x1="160" y1="46" x2="160" y2="102" stroke="#2f6fa8" stroke-width="3" stroke-dasharray="8 8" style="transition:.4s"/>
+<path d="M172 55H250M172 95H250" stroke="#2f6fa8" stroke-width="4" fill="none"/><rect x="250" y="40" width="50" height="70" rx="8" fill="#2f6fa8"/><text x="262" y="82" style="fill:#fff;font-size:22px">💧</text><text x="254" y="125">Pompa air</text>
+<g id="sm" style="opacity:0;transition:.4s" fill="#bbb"><circle class="bub" cx="160" cy="34" r="6"/><circle class="bub" cx="150" cy="30" r="5" style="animation-delay:.4s"/><circle class="bub" cx="172" cy="30" r="5" style="animation-delay:.8s"/></g>
+<rect x="205" y="68" width="10" height="108" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><rect id="mer" x="208" y="168" width="4" height="4" fill="#e55" style="transition:.3s"/><circle cx="210" cy="180" r="7" fill="#e55"/><text x="195" y="62">Termometer</text><text id="tt" x="222" y="130" style="font-weight:700">Dingin</text>
+<text x="100" y="262">Pemanas</text><text x="128" y="175" style="font-size:10px">Reaktor</text><text x="10" y="36">Statif</text><text x="232" y="58" style="font-size:10px">Selang</text></svg>
+<label>Suhu model: <b id="rv">0</b></label><input type="range" id="rs2" min="0" max="100" value="0" oninput="rig()">
+<div class="tabs"><button onclick="rigSet(30,false)">🔥 Pemanasan ringan</button><button class="b" onclick="rr=!rr;rig()">⚗️ Reaksi ON/OFF</button><button class="g" onclick="rigSet(70,true)">✅ Kondisi reaksi</button><button style="background:var(--red)" onclick="rigSet(95,true)">🚨 Uji terlalu panas</button><button class="o" onclick="rigCool()">🧊 Matikan pemanas</button></div>
+<p id="rm" class="note" role="status">Pemanas mati.</p></div>
+<button class="g" onclick="go('prosedur')">Lanjut: Prosedur →</button></section>
+
+<section id="prosedur"><h2>📋 Prosedur Konseptual</h2>
+<div class="warn">☠️🔥 Kegiatan laboratorium nyata hanya boleh dilakukan tenaga laboratorium kompeten dengan SOP dan pengawasan guru. Diagram ini bukan petunjuk kerja.</div>
+<div class="flow card" id="fl"></div>
+<button class="g" onclick="done('prosedur');go('lkpd')">Lanjut: LKPD →</button></section>
+
+<section id="lkpd"><h2>📝 LKPD Interaktif</h2>
+<div class="card"><div class="two"><div>Nama<input id="l_nama"></div><div>Kelas<input id="l_kelas"></div></div>
+<p><b>Tujuan:</b> mengamati simulasi dua tahap dan menyimpulkan perannya.</p>
+<p><b>Dasar teori:</b> transesterifikasi mengubah trigliserida dan metanol menjadi FAME (biodiesel) dan gliserol.</p>
+<p><b>Pertanyaan penelitian:</b> apa yang berubah setelah gliserol dipisahkan?</p>
+<div class="scroll"><table><tr><th>Tahap</th><th>Pengamatan</th></tr><tr><td>Minyak awal</td><td><input id="l_o1"></td></tr><tr><td>Setelah tahap 1</td><td><input id="l_o2"></td></tr><tr><td>Setelah tahap 2</td><td><input id="l_o3"></td></tr><tr><td>Setelah pencucian</td><td><input id="l_o4"></td></tr></table></div>
+<p>Analisis data<textarea id="l_an"></textarea></p><p>Diskusi: mengapa pemisahan gliserol penting?<textarea id="l_di"></textarea></p><p>Kesimpulan<textarea id="l_ks"></textarea></p><p>Refleksi: apa yang paling menarik bagimu?<textarea id="l_rf"></textarea></p>
+<button onclick="saveL()">💾 Simpan</button> <button class="b noprint" onclick="printL()">🖨 Cetak LKPD</button> <span id="lm"></span></div>
+<button class="g" onclick="done('lkpd');go('evaluasi')">Lanjut: Evaluasi →</button></section>
+
+<section id="evaluasi"><h2>🏆 Evaluasi</h2><div id="qz"></div><button onclick="grade()">Nilai jawaban</button> <button class="o" onclick="go('beranda')">Kembali ke Beranda</button><div id="qr"></div></section>
+
+<section id="pengembangan"><h2>🌱 Pengembangan</h2><div class="grid" id="dg"></div>
+<div class="card"><h3>💡 Ide inovasi siswa</h3><textarea id="di" oninput="save('di')" placeholder="Tuliskan idemu..."></textarea></div>
+<button class="o" onclick="done('pengembangan');go('beranda')">Kembali ke Beranda</button></section>
+</main>
+
+<div id="modal" onclick="if(event.target==this)this.classList.remove('on')"><div class="card" id="mb"></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+const S=[["beranda","🏠 Beranda"],["materi","📖 Materi"],["mengapa","🔁 Dua Tahap"],["riset","🔍 Riset"],["alat","🛠 Alat"],["simulasi","⚗️ Simulasi"],["prosedur","📋 Prosedur"],["lkpd","📝 LKPD"],["evaluasi","🏆 Evaluasi"],["pengembangan","🌱 Pengembangan"]];
+const $=id=>document.getElementById(id);
+let st={};try{st=JSON.parse(localStorage.getItem("lm")||"{}")}catch(e){}
+function sv(){try{localStorage.setItem("lm",JSON.stringify(st))}catch(e){}}
+function save(id){st[id]=$(id).value;sv()}
+$("nav").innerHTML=S.map(s=>`<a id="n_${s[0]}" onclick="go('${s[0]}')">${s[1]}</a>`).join("");
+function go(id){S.forEach(s=>{$(s[0]).classList.toggle("on",s[0]==id);$("n_"+s[0]).classList.toggle("on",s[0]==id)});if(location.hash!="#"+id)location.hash=id;window.scrollTo(0,0);if(id!="simulasi")simPause();prog()}
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(S.some(s=>s[0]==h))go(h)});
+function theme(){const r=document.documentElement;const d=r.dataset.theme?r.dataset.theme=="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=d?"light":"dark"}
+const PR=["materi","mengapa","riset","alat","simulasi","prosedur","lkpd","evaluasi","pengembangan"];
+st.d=st.d||[];
+function done(k){if(!st.d.includes(k)){st.d.push(k);sv();toast('✨ Bagian selesai! +10 XP');}prog();renderBadges()}
+function prog(){const n=st.d.length,p=Math.round(n/PR.length*100);$("pb").style.width=p+"%";$("pt").textContent=p+"% ("+n+"/"+PR.length+" bagian)"}
+let toastTimer=null;
+function toast(msg){const el=$("toast");if(!el)return;el.textContent=msg;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2300)}
+function filterNav(q){const v=q.trim().toLowerCase();S.forEach(s=>{const a=$("n_"+s[0]);a.style.display=(!v||s[1].toLowerCase().includes(v)||s[0].includes(v))?"":"none"})}
+function toggleFocus(){document.body.classList.toggle("focus-mode");toast(document.body.classList.contains("focus-mode")?"Mode fokus aktif":"Mode fokus dimatikan")}
+function resetProgress(){if(!confirm("Reset seluruh progres dan lencana belajar? Catatan serta jawaban LKPD tidak dihapus."))return;st.d=[];delete st.sc;sv();prog();renderBadges();toast("Progres belajar direset")}
+const challenges=[
+ ["Apa hasil samping utama transesterifikasi?","Gliserol. Dalam model dua tahap, gliserol dipisahkan di antara tahap agar reaksi berikutnya dapat berlangsung lebih sempurna."],
+ ["Apa nama kimia biodiesel?","FAME (Fatty Acid Methyl Ester), yaitu metil ester asam lemak."],
+ ["Mengapa minyak jelantah menarik sebagai bahan baku?","Karena dapat dimanfaatkan kembali sehingga membantu mengurangi limbah minyak."],
+ ["Apa fungsi kondensor dalam rangkaian?","Mengembunkan uap agar kembali menjadi cairan."],
+ ["Mengapa metanol tidak boleh ditangani sembarangan?","Metanol beracun dan mudah terbakar; penanganannya hanya untuk tenaga laboratorium terlatih."]
+];let challengeIndex=0;
+function newChallenge(){challengeIndex=(challengeIndex+1)%challenges.length;$("challengeQuestion").textContent=challenges[challengeIndex][0];$("challengeAnswer").textContent=challenges[challengeIndex][1];$("challengeAnswer").hidden=true;$("challengeHint").textContent="Coba jawab dulu sebelum membuka pembahasannya."}
+function revealChallenge(){$("challengeAnswer").hidden=false;$("challengeAnswer").classList.remove("pulse");void $("challengeAnswer").offsetWidth;$("challengeAnswer").classList.add("pulse")}
+function renderBadges(){const n=(st.d||[]).length,xp=n*10;$("xpCount").textContent=xp+" XP";const B=[["🌱","Pemula",1],["🧪","Penjelajah lab",3],["🔬","Peneliti",5],["🏆","Master biodiesel",9]];$("badgeList").innerHTML=B.map(b=>`<span class="badge-chip ${n>=b[2]?"":"locked"}" title="${n>=b[2]?"Lencana terbuka":"Selesaikan "+b[2]+" bagian"}">${b[0]} ${b[1]} ${n>=b[2]?"✓":"🔒"}</span>`).join("")}
+document.addEventListener("keydown",e=>{if(e.key==="/"&&!["INPUT","TEXTAREA"].includes(document.activeElement.tagName)){e.preventDefault();$("quickSearch").focus()}if(e.key==="Escape"&&document.activeElement===$("quickSearch")){$("quickSearch").value="";filterNav("")}});
+
+
+const M={"Biodiesel":"Biodiesel adalah bahan bakar terbarukan berupa metil ester asam lemak (FAME) yang dibuat dari minyak nabati atau lemak. Bisa dicampur dengan solar.",
+"Bahan baku":"Minyak nabati baru, lemak hewan, dan minyak jelantah (minyak goreng bekas). Memakai jelantah mengurangi limbah dan biaya bahan.",
+"Esterifikasi":"Reaksi asam lemak bebas (FFA) dengan alkohol menjadi ester dan air. Dipakai bila minyak banyak mengandung FFA, misalnya jelantah.",
+"Transesterifikasi":"Reaksi trigliserida dengan alkohol (metanol) dengan bantuan katalis menjadi FAME dan gliserol.",
+"Trigliserida":"Molekul utama minyak: satu gliserol berikat tiga asam lemak. Inilah yang dipecah saat reaksi.",
+"Metanol":"Alkohol pereaksi. Beracun dan mudah terbakar, sehingga hanya ditangani tenaga laboratorium terlatih.",
+"KOH":"Kalium hidroksida, katalis basa. Bersifat korosif dan hanya ditangani tenaga terlatih.",
+"FAME":"Fatty Acid Methyl Ester, yaitu biodiesel itu sendiri. Lapisan atas setelah pemisahan.",
+"Gliserol":"Hasil samping, lebih berat dari FAME sehingga mengendap di bawah dan dapat dipisahkan.",
+"Dua tahap":"Reaksi transesterifikasi dibagi dua tahap, dengan pemisahan gliserol di antaranya, lalu pencucian dan pengeringan produk."};
+$("mt").innerHTML=Object.keys(M).map(k=>`<button class="o" onclick="mat('${k}')">${k}</button>`).join("");
+function mat(k){$("mc").innerHTML=`<h3>${k}</h3><p>${M[k]}</p>`}mat("Biodiesel");
+
+const R=[["❓ Pertanyaan penelitian","Mengapa reaksi dua tahap dapat memberi biodiesel lebih murni daripada satu tahap?"],["📚 Latar belakang","Minyak jelantah melimpah dan bisa menjadi energi terbarukan."],["🎯 Tujuan","Membandingkan proses satu dan dua tahap secara konseptual."],["🔬 Variabel","Bebas: jumlah tahap. Terikat: kemurnian dan pemisahan gliserol. Kontrol: jenis minyak."],["💭 Hipotesis","Jika gliserol dipisahkan di antara tahap, maka hasil FAME lebih sempurna."],["👀 Pengamatan","Catat perubahan warna, lapisan, dan kejernihan pada simulasi."],["✅ Kesimpulan","Dua tahap dengan pemisahan gliserol membantu pembentukan biodiesel yang lebih sempurna (cocokkan dengan data)."]];
+$("rg").innerHTML=R.map(r=>`<div class="card"><h3>${r[0]}</h3><p>${r[1]}</p></div>`).join("");
+const RF=[["Reaksi transesterifikasi.pdf","dokumen referensi guru: reaksi, trigliserida, FAME, gliserol"],["pembuatan biodiesel skala laboratorium.pptx","dokumen referensi guru: tahapan, alat, pembagian dua tahap"]];
+function refs(){const q=$("rs").value.toLowerCase();$("rl").innerHTML=RF.filter(r=>(r[0]+r[1]).toLowerCase().includes(q)).map(r=>`<li><b>${r[0]}</b>: ${r[1]}</li>`).join("")||"<li>Tidak ada hasil.</li>"}refs();
+st.n=st.n||[];
+function addNote(){const v=$("rn").value.trim();if(!v)return;st.n.push(v);$("rn").value="";sv();notes()}
+function notes(){$("nl").innerHTML=st.n.map(n=>`<li>${n.replace(/</g,"&lt;")}</li>`).join("")}notes();
+
+const A=[["⚗️","Reaktor","Wadah tempat reaksi berlangsung.","Wadah harus kuat dan tertutup baik; hanya dipakai tenaga lab."],["❄️","Kondensor","Mengembunkan uap metanol agar kembali ke wadah.","Pastikan air pendingin mengalir; uap metanol mudah terbakar."],["🌡️","Termometer","Mengukur suhu campuran.","Hati-hati pecah; jangan dipakai mengaduk."],["🌀","Pengaduk","Mencampur bahan agar bereaksi merata.","Kecepatan terkontrol agar tidak memercik."],["🔥","Pemanas","Menjaga suhu reaksi.","Jauhkan dari uap metanol yang mudah terbakar."],["💧","Pompa air","Mengalirkan air ke kondensor.","Jauhkan dari listrik terbuka yang basah."],["🧵","Selang","Menyalurkan air pendingin.","Periksa sambungan agar tidak bocor."],["🏗️","Statif dan klem","Menahan alat tetap tegak.","Kencangkan klem agar alat tidak jatuh."],["🧪","Corong pisah","Memisahkan lapisan FAME dan gliserol.","Tekanan dilepas hati-hati; hanya tenaga lab."],["📏","Gelas ukur","Mengukur volume cairan.","Baca di permukaan cairan sejajar mata."],["🥛","Gelas beker","Wadah dan pencampur kecil.","Jangan dipakai untuk menyimpan bahan berbahaya."],["🍶","Erlenmeyer","Wadah berleher sempit, mengurangi percikan.","Pegang dengan benar saat dipanaskan."],["🌬️","Pengering vakum","Menghilangkan sisa air/metanol dari produk.","Periksa retak pada kaca sebelum dipakai."],["🥽","Kacamata pelindung","Melindungi mata dari percikan bahan kimia.","Dipakai sepanjang kegiatan laboratorium nyata."],["🧤","Sarung tangan tahan kimia","Melindungi kulit dari bahan korosif seperti KOH.","Ganti bila sobek; jangan menyentuh wajah."],["🥼","Jas laboratorium","Melindungi tubuh dan pakaian dari percikan.","Kancing tertutup, lengan panjang."],["💨","Lemari asam","Menyedot uap berbahaya agar tidak terhirup.","Hanya tenaga lab yang bekerja di dalamnya."],["🧯","Pemadam api (APAR)","Memadamkan api awal; penting karena metanol mudah terbakar.","Kenali lokasinya; api besar: evakuasi dan hubungi petugas."],["🚿","Pencuci mata dan shower darurat","Membilas bahan kimia yang mengenai mata atau tubuh.","Ketahui lokasinya sebelum kegiatan dimulai."],["⏱️","Pengatur suhu (termostat)","Menjaga suhu pemanas agar tidak berlebih.","Alat pengaman agar tidak terjadi terlalu panas."]];
+$("ag").innerHTML=A.map((a,i)=>`<div class="card tool" onclick="tool(${i})"><div class="ic">${a[0]}</div><b>${a[1]}</b></div>`).join("");
+function tool(i){const a=A[i];$("mb").innerHTML=`<div style="font-size:70px;text-align:center">${a[0]}</div><h3>${a[1]}</h3><p><b>Fungsi:</b> ${a[2]}</p><p>⚠️ <b>Keselamatan:</b> ${a[3]}</p><button onclick="$('modal').classList.remove('on')">Tutup</button>`;$("modal").classList.add("on")}
+
+var rt=0,rr=false,cl=null;
+(function(){let s="";for(let i=0;i<8;i++)s+=`<circle class="bub" style="animation-delay:${i*.2}s" cx="${126+i*10}" cy="205" r="${2+i%3}" fill="#fff" fill-opacity=".85"/>`;$("bb").innerHTML=s})();
+function rig(){rt=+$("rs2").value;$("rv").textContent=rt;const hot=rt>=85,opt=rt>=45&&!hot,warm=rt>=15,s=(i,p,v)=>$(i).style[p]=v;
+s("hp","opacity",rt/100);$("hp").setAttribute("fill",hot?"#ff2a1f":"#ff9a2f");
+$("mer").setAttribute("y",168-rt);$("mer").setAttribute("height",rt+4);$("mer").setAttribute("fill",hot?"#e01":"#e55");
+$("tt").textContent=hot?"TERLALU PANAS":opt?"Optimal":warm?"Hangat":"Dingin";
+s("hw","opacity",warm?Math.min(1,rt/50):0);s("sm","opacity",hot?1:0);s("cd","opacity",warm?1:.25);
+$("fl2").style.animation=hot?"shake .2s infinite":"";$("st").classList.toggle("on",rr||warm);
+s("bb","opacity",(rr&&opt)||hot?1:0);$("bb").classList.toggle("fast",hot);
+s("lq","fill",hot?"#a85a10":rr?"#eed36b":"#d9a521");s("lg","height",(rr?22:0)+"px");s("lg","y",(rr?193:215)+"px");
+const m=$("rm");m.className="note"+(hot?" hotm hotb":"");
+m.textContent=hot?"🔥 BAHAYA (model): terlalu panas! Uap metanol mudah terbakar dan tekanan dalam wadah naik. Pada kegiatan nyata, tenaga lab segera mematikan pemanas dan menghentikan kegiatan sesuai SOP.":opt&&rr?"⚗️ Reaksi berlangsung: gelembung muncul, warna minyak berubah, dan gliserol mulai mengendap di dasar.":opt?"Suhu cukup: pengaduk bekerja dan kondensor mengembunkan uap.":warm?"Pemanas menyala: panas merambat, termometer naik, pengaduk dan air pendingin mulai bekerja.":"Pemanas mati."}
+function rigSet(v,r){clearInterval(cl);$("rs2").value=v;rr=r;rig()}
+function rigCool(){clearInterval(cl);cl=setInterval(()=>{const e=$("rs2");e.value=Math.max(0,+e.value-4);rig();if(+e.value==0)clearInterval(cl)},120)}
+function rigAuto(n){const t=[[0,0],[0,0],[70,1],[20,1],[70,1],[20,1],[10,0],[35,0]][n];if(t)rigSet(t[0],!!t[1])}
+rig();
+const P=[["Minyak (jelantah)","Minyak disaring dan dipersiapkan secara konsep.","Minyak berwarna kuning keemasan: trigliserida.",0,0,"#d9a521"],["Reaksi tahap 1","Sebagian besar (80%) reaksi berlangsung.","Trigliserida mulai menjadi FAME dan gliserol.",50,0,"#d98c21"],["Pemisahan gliserol 1","Gliserol mengendap di bawah dan dipisahkan.","Gliserol lebih berat dari FAME.",50,40,"#d98c21"],["Reaksi tahap 2","Sisa (20%) reaksi menyempurnakan hasil.","Sisa trigliserida berubah menjadi FAME.",70,0,"#e0b02a"],["Pemisahan kembali","Gliserol sisa dipisahkan lagi.","Lapisan FAME makin bersih.",70,25,"#e0b02a"],["Pencucian","Produk dicuci untuk membuang sisa pengotor.","Warna menjadi lebih jernih.",70,0,"#eed36b"],["Pengeringan","Sisa air dihilangkan.","Biodiesel akhir: jernih kuning keemasan.",70,0,"#f2dc7a"]];
+let si=0,tm=null;
+function show(){const p=P[si-1];if(!p){rigSet(0,false);$("st").textContent="Siap dimulai";$("sd").textContent="Tekan Mulai.";$("sl2").setAttribute("height",0);$("sl3").setAttribute("height",0);$("sb").style.width="0";$("sn").textContent=0;return}
+$("st").textContent=si+". "+p[0];$("sd").textContent=p[1];$("sn").textContent=si;$("sb").style.width=si/7*100+"%";
+$("sl2").setAttribute("y",190-p[3]-0);$("sl2").setAttribute("height",Math.max(p[3],8)+(si==1?40:0));$("sl2").setAttribute("fill",p[5]);
+$("sl3").setAttribute("y",190);$("sl3").setAttribute("height",0);
+if(p[4]){$("sl3").setAttribute("y",190-p[4]/2);$("sl3").setAttribute("height",p[4]/2)}
+$("sl4").textContent=[2,4].includes(si)?"🔥":"";$("sx").textContent="💡 "+p[2];rigAuto(si)}
+function tick(){if(si>=7){simPause();$("sd").textContent+=" Simulasi selesai!";done("simulasi");return}si++;show()}
+function simStart(){simPause();si=0;$("sx").style.display="none";tick();tm=setInterval(tick,3000)}
+function simPause(){clearInterval(tm);tm=null}
+function simResume(){if(!tm&&si>0&&si<7)tm=setInterval(tick,3000)}
+function simReset(){simPause();si=0;$("sx").style.display="none";show()}
+function simExplain(){if(!si){$("sx").textContent="Mulai simulasi dahulu.";}$("sx").style.display="block"}
+show();
+function anim(){["o1","o2","g2"].forEach(i=>$(i).animate([{opacity:.2},{opacity:1}],{duration:1200,iterations:2}));$("o1").animate([{height:"10px",y:"88px"},{height:"38px",y:"60px"}],{duration:1500}); $("g2").animate([{height:"0px"},{height:"14px"}],{duration:1500})}
+
+const F=[["s0","Persiapan bahan (minyak jelantah)"],["s1","TAHAP 1: reaksi (80%)"],["s1","Pemisahan gliserol"],["s2","TAHAP 2: reaksi (20%)"],["s2","Pemisahan gliserol kembali"],["s0","Pencucian"],["s0","Pengeringan"],["s0","Biodiesel akhir ✅"]];
+$("fl").innerHTML=F.map((f,i)=>`<div class="step ${f[0]}">${f[1]}</div>${i<F.length-1?'<div class="arrow">⬇</div>':""}`).join("");
+
+const L=["l_nama","l_kelas","l_o1","l_o2","l_o3","l_o4","l_an","l_di","l_ks","l_rf"];
+L.forEach(i=>{if(st[i])$(i).value=st[i]});
+function saveL(){L.forEach(i=>st[i]=$(i).value);sv();$("lm").textContent="✅ Tersimpan";done("lkpd")}
+function printL(){$("lm").textContent="Untuk mencetak, gunakan Export → PDF pada halaman artifact ini.";}
+
+const MC=[["Biodiesel termasuk bahan bakar…",["Fosil","Terbarukan","Nuklir"],1,"Dibuat dari minyak nabati/lemak."],["Nama lain biodiesel dalam kimia?",["FAME","KOH","TAG"],0,"Fatty Acid Methyl Ester."],["Bahan baku limbah yang bisa dipakai?",["Minyak jelantah","Air laut","Pasir"],0,"Jelantah mengurangi limbah."],["Molekul utama minyak?",["Trigliserida","Glukosa","Protein"],0,"Satu gliserol dan tiga asam lemak."],["Hasil samping reaksi?",["Gliserol","Garam dapur","Oksigen"],0,"Gliserol mengendap."],["Alkohol yang dipakai di referensi?",["Metanol","Gula","Cuka"],0,"Pereaksi transesterifikasi."],["KOH berfungsi sebagai…",["Pewarna","Katalis","Pelarut air"],1,"Mempercepat reaksi."],["KOH bersifat…",["Korosif","Netral","Manis"],0,"Merusak kulit dan logam."],["Metanol bersifat…",["Aman diminum","Beracun dan mudah terbakar","Tidak berbau"],1,"Hanya tenaga terlatih."],["Esterifikasi melibatkan…",["Asam lemak bebas","Garam","Logam"],0,"FFA dan alkohol menjadi ester dan air."],["Pembagian dua tahap pada referensi?",["50:50","80:20","10:90"],1,"80% tahap 1 dan 20% tahap 2."],["Alat pemisah FAME dan gliserol?",["Corong pisah","Termometer","Statif"],0,"Memisahkan dua lapisan."],["Fungsi kondensor?",["Mengembunkan uap","Mengukur suhu","Menimbang"],0,"Uap kembali menjadi cair."],["Lapisan bawah setelah pemisahan?",["FAME","Gliserol","Udara"],1,"Gliserol lebih berat."],["Percobaan nyata hanya boleh…",["Siswa sendiri di rumah","Tenaga lab dengan SOP dan guru","Siapa saja"],1,"Demi keselamatan."]];
+const TF=[["Gliserol dipisahkan di antara tahap.",true],["Metanol aman disentuh langsung.",false],["Biodiesel dapat berasal dari minyak jelantah.",true],["Transesterifikasi menghasilkan FAME.",true],["KOH tidak berbahaya.",false]];
+const ES=[["Jelaskan perbedaan esterifikasi dan transesterifikasi.",["asam lemak bebas","trigliserida","ester"]],["Mengapa gliserol perlu dipisahkan?",["gliserol","reaksi","mengendap","murni"]],["Mengapa memakai dua tahap?",["tahap","sempurna","gliserol","pisah"]],["Apa manfaat minyak jelantah untuk lingkungan?",["limbah","terbarukan","lingkungan","emisi"]],["Mengapa eksperimen nyata tidak boleh dilakukan sendiri?",["beracun","korosif","terbakar","bahaya","sop"]]];
+let h="<h3>A. Pilihan ganda (15)</h3>";
+MC.forEach((m,i)=>h+=`<div class="q"><b>${i+1}. ${m[0]}</b>${m[1].map((o,j)=>`<label><input type="radio" name="m${i}" value="${j}"> ${o}</label>`).join("")}</div>`);
+h+="<h3>B. Benar-Salah (5)</h3>";
+TF.forEach((m,i)=>h+=`<div class="q"><b>${i+1}. ${m[0]}</b><label><input type="radio" name="t${i}" value="1"> Benar</label><label><input type="radio" name="t${i}" value="0"> Salah</label></div>`);
+h+="<h3>C. Uraian (5)</h3>";
+ES.forEach((m,i)=>h+=`<div class="q"><b>${i+1}. ${m[0]}</b><textarea id="e${i}"></textarea></div>`);
+$("qz").innerHTML=h;
+function grade(){let sc=0,r="";const v=n=>{const e=document.querySelector(`input[name=${n}]:checked`);return e?+e.value:-1};
+MC.forEach((m,i)=>{const a=v("m"+i);const ok=a==m[2];if(ok)sc+=2;r+=`<p class="${ok?"ok":"no"}">PG ${i+1}: ${ok?"Benar":"Salah"}. Jawaban: ${m[1][m[2]]}. ${m[3]}</p>`});
+TF.forEach((m,i)=>{const a=v("t"+i);const ok=a==(m[1]?1:0);if(ok)sc+=2;r+=`<p class="${ok?"ok":"no"}">B/S ${i+1}: ${ok?"Benar":"Salah"}. Jawaban: ${m[1]?"Benar":"Salah"}.</p>`});
+ES.forEach((m,i)=>{const t=$("e"+i).value.toLowerCase();const n=m[1].filter(k=>t.includes(k)).length;const p=n>=2?4:n==1?2:0;sc+=p;r+=`<p class="${p?"ok":"no"}">Uraian ${i+1}: ${p}/4. Kata kunci jawaban baik: ${m[1].join(", ")}.</p>`});
+const max=15*2+5*2+5*4,pct=Math.round(sc/max*100);st.sc=pct;if(pct>=60)done("evaluasi");sv();
+const nm=st.l_nama||"Peserta";
+$("qr").innerHTML=`<div class="card"><h3>Skor: ${sc}/${max} (${pct})</h3><p>Uraian dinilai otomatis dari kata kunci, jadi guru perlu memeriksa ulang.</p>${r}</div>`+(pct>=60?`<div class="cert"><h2>🏅 Sertifikat Penyelesaian</h2><p>Diberikan kepada</p><h1>${nm.replace(/</g,"&lt;")}</h1><p>telah menyelesaikan simulasi Laboratorium Maya Biodiesel dengan nilai <b>${pct}</b>.</p><p>${new Date().toLocaleDateString("id-ID")}</p></div>`:`<div class="warn">Nilai minimal sertifikat 60. Ulangi materi dan coba lagi.</div>`);window.scrollTo(0,$("qz").offsetHeight)}
+
+const D=[["⚙️","Teknologi biodiesel","Katalis baru dan proses kontinu terus diteliti agar lebih efisien."],["🍳","Minyak jelantah","Mengumpulkan jelantah mencegah pencemaran air dan menambah bahan baku."],["🌞","Energi terbarukan","Biodiesel membantu mengurangi ketergantungan pada bahan bakar fosil."],["🌍","Dampak lingkungan","Pembakarannya umumnya mengurangi emisi tertentu, namun produksi tetap harus dikelola aman."],["🔭","Penelitian lanjutan","Membandingkan bahan baku, mengolah gliserol, dan mengoptimalkan tahapan."]];
+$("dg").innerHTML=D.map(d=>`<div class="card"><div class="ic">${d[0]}</div><h3>${d[1]}</h3><p>${d[2]}</p></div>`).join("");
+["rn","di"].forEach(i=>{if(st[i])$(i).value=st[i]});
+const h0=location.hash.slice(1);go(S.some(s=>s[0]==h0)?h0:"beranda");renderBadges();
+</script>
+</body>
+</html>
